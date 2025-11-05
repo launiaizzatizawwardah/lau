@@ -31,15 +31,24 @@ const Countdown = () => {
   }, []);
 
   return (
-    <section className="py-16 px-4 bg-rose-600 text-white">
+    <section className="py-16 px-4 bg-[#1B3C53] text-[#F7F3EF]">
       <div className="max-w-4xl mx-auto text-center">
-        <h2 className="font-great-vibes text-4xl mb-8">Menuju Hari Bahagia</h2>
-        
+        <h2 className="font-great-vibes text-4xl mb-8 text-[#F7F3EF]">
+          Menuju Hari Bahagia
+        </h2>
+
         <div className="flex justify-center gap-4 md:gap-6">
           {Object.entries(timeLeft).map(([unit, value]) => (
-            <div key={unit} className="bg-white bg-opacity-20 rounded-lg p-4 w-20 md:w-24 backdrop-blur-sm">
-              <div className="text-3xl md:text-4xl font-bold">{value}</div>
-              <div className="text-sm uppercase">{unit}</div>
+            <div
+              key={unit}
+              className="bg-[#F7F3EF]/20 rounded-lg p-4 w-20 md:w-24 backdrop-blur-sm border border-[#F7F3EF]/30 shadow-md"
+            >
+              <div className="text-3xl md:text-4xl font-bold text-[#F7F3EF]">
+                {value}
+              </div>
+              <div className="text-sm uppercase text-[#F7F3EF]/90">
+                {unit}
+              </div>
             </div>
           ))}
         </div>

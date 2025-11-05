@@ -1,11 +1,11 @@
-import { motion } from 'framer-motion';
-import heroBg from '../assets/images/hero-bg.jpg'; // Import gambar dari src
+import { motion } from "framer-motion";
+import heroBg from "../assets/images/background.png"; // Pastikan path-nya benar
 
 const Hero = () => {
   return (
     <section
       id="Hero"
-      className="relative h-screen flex items-center justify-center bg-cover bg-center"
+      className="relative h-screen flex flex-col justify-end items-center bg-cover bg-center"
     >
       {/* Gambar Background */}
       <img
@@ -14,21 +14,21 @@ const Hero = () => {
         className="absolute inset-0 w-full h-full object-cover"
       />
 
-      {/* Overlay Gelap */}
-      <div className="absolute inset-0 bg-black bg-opacity-50 backdrop-blur-sm"></div>
+      {/* Overlay Navy Tipis (tanpa blur) */}
+      <div className="absolute inset-0 bg-black/10"></div>
 
-      {/* Konten Tengah */}
-      <div className="relative z-10 text-center px-4">
+      {/* Konten di Bawah */}
+      <div className="relative z-10 text-center px-30 pb-20">
         <motion.div
-          initial={{ opacity: 0, y: -20 }}
+          initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <h1 className="font-great-vibes text-5xl md:text-7xl text-white mb-4 drop-shadow-lg">
-            Made & Putu
+          <h1 className="font-great-vibes text-5xl md:text-7xl text-[#1B3C53] mb-3 drop-shadow-lg">
+            Launia & Egi
           </h1>
-          <p className="text-lg md:text-2xl text-white mb-6 tracking-widest uppercase drop-shadow-md">
-            30 Agustus 2025
+          <p className="text-lg md:text-2xl text-[#2E5673] mb-6 tracking-widest uppercase">
+            02 April 2030
           </p>
         </motion.div>
 

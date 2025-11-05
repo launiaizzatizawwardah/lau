@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 
 const Quote = () => {
   return (
-    <section className="py-16 px-4 bg-rose-50">
+    <section className="py-16 px-4 bg-[#F7F3EF]">
       <div className="max-w-4xl mx-auto">
         <motion.div
           initial={{ opacity: 0 }}
@@ -11,29 +11,30 @@ const Quote = () => {
           transition={{ duration: 1 }}
           className="text-center"
         >
-          {/* Kutipan dalam Bahasa Sanskerta */}
+          {/* Doa Pembuka */}
           <div className="mb-8">
-            <h3 className="font-great-vibes text-3xl md:text-4xl text-rose-600 mb-4">
-              "Om Awighnam Astu Namo Siddham"
+            <h3 className="font-great-vibes text-3xl md:text-4xl text-[#1B3C53] mb-4">
+              بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ
             </h3>
-            <p className="text-gray-600 italic">
-              Semoga tidak ada halangan, segala sesuatu semoga berhasil
+            <p className="text-gray-700 italic">
+              Dengan menyebut nama Allah Yang Maha Pengasih lagi Maha Penyayang
             </p>
           </div>
 
           {/* Garis pemisah dekoratif */}
           <div className="flex items-center justify-center mb-8">
-            <div className="h-px bg-rose-200 w-16"></div>
-            <div className="mx-4 text-rose-400">✻</div>
-            <div className="h-px bg-rose-200 w-16"></div>
+            <div className="h-px bg-[#234C6A]/40 w-16"></div>
+            <div className="mx-4 text-[#234C6A]">✻</div>
+            <div className="h-px bg-[#234C6A]/40 w-16"></div>
           </div>
 
           {/* Kutipan dari Al-Qur'an */}
           <div>
-            <h3 className="font-great-vibes text-3xl md:text-4xl text-rose-600 mb-4">
-              "Dan di antara tanda-tanda kekuasaan-Nya adalah Dia menciptakan untukmu pasangan hidup..."
+            <h3 className="font-great-vibes text-3xl md:text-4xl text-[#1B3C53] mb-4 leading-relaxed">
+              “Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri,  
+              supaya kamu cenderung dan merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang.”
             </h3>
-            <p className="text-gray-600">QS. Ar-Rum: 21</p>
+            <p className="text-gray-700 mt-2">— QS. Ar-Rum: 21 —</p>
           </div>
         </motion.div>
 
@@ -48,9 +49,9 @@ const Quote = () => {
                 duration: 2,
                 delay: item * 0.3
               }}
-              className="text-rose-400 text-xl"
+              className="text-[#234C6A] text-xl"
             >
-              ✽
+              ❈
             </motion.div>
           ))}
         </div>

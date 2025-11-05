@@ -1,78 +1,98 @@
-import { FaInstagram } from 'react-icons/fa';
+import { FaInstagram } from "react-icons/fa";
+import madeft from "../assets/images/egi.JPG";
+import putuft from "../assets/images/nia.JPG";
+import bgCouple from "../assets/images/bg2.JPG"; // ✨ import background foto
 
-import madeft from '../assets/images/made.jpg';
-import putuft from '../assets/images/putu.jpg';
 const CoupleProfile = () => {
-  // Replace with actual Instagram URLs or remove if not needed
   const groomInstagram = "https://instagram.com/made";
   const brideInstagram = "https://instagram.com/putu";
 
   return (
-    <section className="py-16 px-4 bg-white" id="couple">
-      <div className="max-w-6xl mx-auto">
-        <h2 className="font-great-vibes text-4xl text-center text-rose-600 mb-12">Mempelai</h2>
-        
+    <section
+      id="couple"
+      className="relative py-16 px-7 bg-cover bg-center bg-no-repeat"
+      style={{ backgroundImage: `url(${bgCouple})` }}
+    >
+      {/* Overlay lembut biar teks tetap kebaca */}
+      <div className="absolute inset-0 bg-[#F7F3EF]/50"></div>
+
+      {/* Konten */}
+      <div className="relative max-w-6xl mx-auto z-10">
+        <h2 className="font-great-vibes text-4xl text-center text-[#1B3C53] mb-12">
+          Mempelai
+        </h2>
+
         <div className="flex flex-col md:flex-row items-center justify-center gap-12">
           {/* Groom */}
           <div className="text-center">
-            <div className="rounded-full overflow-hidden border-4 border-rose-400 w-48 h-48 mx-auto mb-6 shadow-lg">
-              <img 
-                src={madeft} 
-                alt="Made  - Mempelai Pria" 
+            <div className="rounded-full overflow-hidden border-4 border-[#234C6A] w-48 h-48 mx-auto mb-6 shadow-lg">
+              <img
+                src={madeft}
+                alt="Made - Mempelai Pria"
                 className="w-full h-full object-cover"
                 loading="lazy"
               />
             </div>
-            <h3 className="text-2xl font-semibold mb-2">Made</h3>
-            <p className="text-gray-600 mb-1">Putra pertama dari</p>
-            <p className="text-gray-600 mb-4">Bapak Nyoman & Ibu Komang</p>
-            
+            <h3 className="text-2xl font-semibold mb-2 text-[#1B3C53]">
+              Virgiawan Aqil Ridwan
+            </h3>
+            <p className="text-gray-700 mb-1">Anak ke 2 dari</p>
+            <p className="text-gray-700 mb-4">
+              Bapak Ridwansyah S.K.m & Ibu Yenny Santri S.Tr.Kg
+            </p>
+
             {groomInstagram ? (
-              <a 
-                href={groomInstagram} 
-                target="_blank" 
+              <a
+                href={groomInstagram}
+                target="_blank"
                 rel="noopener noreferrer"
-                className="text-rose-600 hover:text-rose-700 flex items-center justify-center gap-2"
+                className="text-[#1B3C53] hover:text-[#234C6A] flex items-center justify-center gap-2"
                 aria-label="Instagram Mempelai Pria"
               >
-                <FaInstagram /> @made
+                <FaInstagram /> @egiiiii
               </a>
             ) : (
-              <div className="text-rose-600 flex items-center justify-center gap-2">
-                <FaInstagram /> @made
+              <div className="text-[#1B3C53] flex items-center justify-center gap-2">
+                <FaInstagram /> @egiiii
               </div>
             )}
           </div>
-          
-          <div className="font-great-vibes text-4xl text-rose-600 hidden md:block">&</div>
-          
+
+          <div className="font-great-vibes text-4xl text-[#1B3C53] hidden md:block">
+            &
+          </div>
+
           {/* Bride */}
           <div className="text-center">
-            <div className="rounded-full overflow-hidden border-4 border-rose-400 w-48 h-48 mx-auto mb-6 shadow-lg">
-              <img 
+            <div className="rounded-full overflow-hidden border-4 border-[#234C6A] w-48 h-48 mx-auto mb-6 shadow-lg">
+              <img
                 src={putuft}
-                alt="Putu - Mempelai Wanita" 
+                alt="Putu - Mempelai Wanita"
                 className="w-full h-full object-cover"
                 loading="lazy"
               />
             </div>
-            <h3 className="text-2xl font-semibold mb-2">Putu</h3>
-            <p className="text-gray-600 mb-1">Putri kedua dari</p>
-            <p className="text-gray-600 mb-4">Bapak Wayan & Ibu Made</p>
-            
+            <h3 className="text-2xl font-semibold mb-2 text-[#1B3C53]">
+              Launia Izzati Zawwardah
+            </h3>
+            <p className="text-gray-700 mb-1">Putri ke 1 dari</p>
+            <p className="text-gray-700 mb-4">
+              Bapak Mario Marfin & Ibu Ngasriyatin S.Pd.I
+            </p>
+
             {brideInstagram ? (
-              <a 
-                href={brideInstagram} 
-                target="_blank" 
+              <a
+                href={brideInstagram}
+                target="_blank"
                 rel="noopener noreferrer"
-                className="text-rose-600 hover:text-rose-700 flex items-center justify-center gap-2"
+                className="text-[#1B3C53] hover:text-[#234C6A] flex items-center justify-center gap-2"
                 aria-label="Instagram Mempelai Wanita"
               >
-                <FaInstagram /> @putu
+                <FaInstagram /> @lauuu
               </a>
             ) : (
-              <div className="text-rose-600 flex items-center justify-center gap-2">
-                <FaInstagram /> @putu
+              <div className="text-[#1B3C53] flex items-center justify-center gap-2">
+                <FaInstagram /> @lauuu
               </div>
             )}
           </div>
